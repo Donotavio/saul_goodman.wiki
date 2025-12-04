@@ -1,21 +1,21 @@
 # Saul Goodman Extension
 
-Extensão anti-procrastinação que julga seu foco em tempo real, com relatoríos dramáticos, terremotos visuais e total sigilo local. Funciona em conjunto com um site estático de apresentação (independente da extensão).
+Extensão anti-procrastinação que julga seu foco em tempo real, com relatórios dramáticos, alertas “terremoto” e 100% de sigilo local. Funciona em Chrome (Manifest V3).
 
-- Navegadores: Chrome (Manifest V3).
-- Privacidade: 100% local em chrome.storage.local (sem servidores).
-- Público: pessoas que querem medir foco, bloquear vilões e ter relatórios prontos para liderança.
+- [[Instalação]]
+- [[Uso da Extensão]]
+- [[Recursos Detalhados]]
+- [[Métricas, Relatórios e Dados]]
+- [[Privacidade e Dados]]
+- [[FAQ e Troubleshooting]]
+- [[Arquitetura e Referências]]
+- [[Contribuição]]
+- [Instalar a extensão](https://chromewebstore.google.com/detail/fllkkpfaajgppbnlfoebeendceckcffe/)
 
-## Principais entregas
-- Monitoramento de abas e atividade com índice de procrastinação ao vivo (badge).
-- Modo terremoto para alertas críticos (tremor + sirene opcional).
-- Relatório diário com gráficos, ranking e narrativa IA opcional.
+## O que entrega
+- Monitoramento de abas/atividade e índice de procrastinação ao vivo (badge).
+- Modo terremoto com tremor e sirene opcional.
+- Relatório diário com gráficos, ranking, timeline e narrativa IA opcional.
 - Listas produtivas/vilãs personalizáveis.
 - Exportações CSV/PDF em um clique.
-
-## Comece por aqui
-- [Instalação](./Instalacao)
-- [Uso da Extensão](./Uso-da-Extensao)
-- [Recursos Detalhados](./Recursos-Detalhados)
-- [Privacidade e Dados](./Privacidade-e-Dados)
-- [FAQ e Solução de Problemas](./FAQ-e-Troubleshooting)
+- Privacidade: dados em `chrome.storage.local`, sem servidores.
