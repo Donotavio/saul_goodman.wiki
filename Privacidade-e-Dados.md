@@ -1,0 +1,6 @@
+- Zero servidores: nada é enviado para fora.
+- Dados sensíveis: listas de domínios, tempo, eventos de foco/ociosidade.
+- Onde ficam: chrome.storage.local.
+- Chave OpenAI: opcional, salva localmente; usada só para narrativa IA.
+- Registro: sem logs remotos; sem analytics externos.
+- Permissões: revisamos manifest.json para evitar excessos; não adicionamos permissões novas sem justificativa.
