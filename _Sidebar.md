@@ -1,10 +1,10 @@
+- [[Home]]
+- [[Instalação]]
+- [[Uso da Extensão]]
+- [[Recursos Detalhados]]
+- [[Métricas, Relatórios e Dados]]
+- [[Privacidade e Dados]]
+- [[FAQ e Troubleshooting]]
+- [[Arquitetura e Referências]]
+- [[Contribuição]]
 - [Instalar a extensão](https://chromewebstore.google.com/detail/fllkkpfaajgppbnlfoebeendceckcffe/)
-- [Home](Home)
-- [Instalação](Instalacao)
-- [Uso da Extensão](Uso-da-Extensao)
-- [Recursos Detalhados](Recursos-Detalhados)
-- [Métricas, Relatórios e Dados](Metricas-Relatorios-e-Dados)
-- [Privacidade e Dados](Privacidade-e-Dados)
-- [FAQ e Troubleshooting](FAQ-e-Troubleshooting)
-- [Arquitetura e Referências](Arquitetura-e-Referencias)
-- [Contribuição](Contribuicao)
