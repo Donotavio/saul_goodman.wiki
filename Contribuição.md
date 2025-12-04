@@ -1,0 +1,5 @@
+- Padrão de commit: assuntos curtos e imperativos (ex.: “Add inactive time tracking to metrics”).
+- Rodar `npm run build` antes de PR para garantir dist atualizado.
+- Evitar novas permissões no manifest sem justificativa.
+- Manter docs sincronizados quando alterar métricas, rastreamento ou UX.
+- Testes: adicione casos focados ao mexer em scoring, storage ou lógica de tabs.
